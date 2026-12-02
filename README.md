@@ -10,8 +10,7 @@ Hi 👋, I'm Kingsley, a Mobile developer and lifelong learner that loves buildi
 
 ## Get in touch
  - Twitter: https://twitter.com/coderofdelta
- - Email: Momahkings@gmail.com
- 
+
 
 
 
